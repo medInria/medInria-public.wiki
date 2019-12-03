@@ -77,9 +77,9 @@ In QtCreator:
 
 ## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
 
-/!\ To update
 ```
-cmake .. -G "Visual Studio 16 2019" -A Win32 #or "Visual Studio 14 2015", "Visual Studio 15 2017" without the "-A Win32" parameter
+cmake .. -G "Visual Studio 16 2019" -A Win32 
+# Or "Visual Studio 14 2015", "Visual Studio 15 2017", without the "-A Win32" parameter
 msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configuration=Release
 ```
 Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
