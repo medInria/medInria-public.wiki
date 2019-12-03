@@ -23,7 +23,7 @@ sudo apt install qtcreator
 /!\ To update
 
 ```bash
-yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-devel qtwebkit-devel
+yum install gcc gcc-g++ gcc-c++ git cmake qt5 qt-devel libXt-devel boost-devel qtwebkit-devel
 ```
 
 ## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Mac
