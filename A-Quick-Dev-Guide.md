@@ -26,6 +26,11 @@ sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-d
 sudo apt install qtcreator
 ```
 
+On Ubuntu 16: 
+```bash
+sudo apt install g++-7
+```
+
 ### On RPM based distributions (Fedora, Red-Hat, OpenSUSE...)
 
 /!\ To update
