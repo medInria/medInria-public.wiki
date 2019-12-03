@@ -1,11 +1,19 @@
 # ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Minimum supported OS
 
  * Ubuntu 16 / 18
- * Fedora (v?)
+ * Fedora 30
  * Mac 10.13
  * Windows 10
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites for running the binary
+
+Qt5 is needed to launch the application:
+
+ * for ubuntu: qt5-default qttools5 qtdeclarative5 libqt5x11extras5 libqt5svg5
+ * for fedora: qt5
+
+
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites for compilation
 
 ## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
 
