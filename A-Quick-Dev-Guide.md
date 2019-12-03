@@ -33,8 +33,6 @@ sudo apt install g++-7
 
 ### On RPM based distributions (Fedora, Red-Hat, OpenSUSE...)
 
-/!\ To update
-
 ```bash
 yum install gcc gcc-g++ gcc-c++ git cmake qt5 qt-devel libXt-devel boost-devel qtwebkit-devel
 ```
