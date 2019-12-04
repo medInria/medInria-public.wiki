@@ -17,7 +17,7 @@ Qt5 is needed to launch the application:
 
 ## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
 
-CMake should be >= CMake 3.3. You can check with cmake --version.
+CMake should be >= CMake 3.3. You can check with `cmake --version`.
 
 ### On Deb based distributions (Debian, Ubuntu, Mint...)
 
