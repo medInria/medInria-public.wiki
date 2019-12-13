@@ -1,11 +1,10 @@
 # Boost
 
 ## Description
-Boost is collection of software libraies and headers for C++.
+Boost is collection of software libraries and headers for C++.
  
 ## Usage
-Dans le cadre de medInria **`Boost`** apporte le support des _polynômes de Legendre_ pour les _harmonique sphérique_.<br/>
-Sa mise en oeuvre est présente dans le plugin **`itkDataSHImage`**.
+In medInria, boost is used for Legendre polynomials and spherical harmonics in `itkDataSHImage`.
 
 ## Related pages
  * [Download](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z)
