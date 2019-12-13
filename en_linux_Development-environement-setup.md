@@ -1,11 +1,12 @@
 # Installing the development environment
 
-# Preliminary stage
+## Preliminary stage
 |       |   |
 |-------|---|
-| **Clés SSH**<br/>SSH keys to access GitHub.                                           | [Installation steps](en_linux_ssh) |
+| **SSH Keys**<br/>SSH keys to access GitHub.                                           | [Installation steps](en_linux_ssh) |
 |       |   |
-## List of prerequisite software:
+
+## List of prerequisites
 
 |       |   |   |   |
 |-------|---|---|---|
