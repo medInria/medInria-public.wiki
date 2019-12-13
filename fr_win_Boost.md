@@ -4,7 +4,7 @@
 Boost est une collection de bibliothèques logicielles pour le C++.
  
 ## Utilisation
-Dans le cadre de medInria **`Boost`** apporte le support des _polynômes de Legendre_ pour les _harmonique sphérique_.<br/>
+Dans le cadre de medInria `Boost` apporte le support des _polynômes de Legendre_ pour les _harmoniques sphériques_.<br/>
 Sa mise en oeuvre est présente dans le plugin **`itkDataSHImage`**.
 
 ## Pages relatives
@@ -18,7 +18,7 @@ _Par exemple boost_1_70_0.7z_<br/>
 
 Cliquez sur `Extraire les fichiers...`.<br/><br/>
 [[/img/devenv/windows/boost/Boost_1.PNG|alt="Extraire les fichiers, menu contextuel"]]<br/><br/><br/><br/>
-Effectuer l'extraction de préférence dans `C:\`.<br/><br/>
+Effectuez l'extraction de préférence dans `C:\`.<br/><br/>
 [[/img/devenv/windows/boost/Boost_2.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
 Renommez si possible le répertoire d'extraction en `C:\boost`.<br/><br/>
 [[/img/devenv/windows/boost/Boost_3.PNG|alt="Ancien nom"]]
