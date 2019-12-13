@@ -1,11 +1,11 @@
 # PuTTY
 
 ## Description
-PuTTY is an SSH client.
+PuTTY is a SSH client.
  
 ## Usage
-As part of medInria ** `PuTTY` ** brings the generation of SSH keys. <br/>
-** IMPORTANT ** SSH keys are essential for 'private parties' of medInria and greatly facilitate transactions with github.
+As part of medInria `PuTTY` generates the SSH keys. <br/>
+**IMPORTANT**: SSH keys are essential for 'private parties' of medInria and greatly facilitate exchanges with Github.
 
 ## Pages relatives
  * [Download](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.71-installer.msi)
@@ -14,6 +14,7 @@ As part of medInria ** `PuTTY` ** brings the generation of SSH keys. <br/>
 ## Installation
 ### Process
 Follow the default PuTTY installation.
+
 ### Post installation
 In a console in the current user's directory, run the `mkdir .ssh` command <br/>
 [[/img/devenv/windows/sshKey.PNG|alt="creating the .ssh key folder "]] <br/> <br/>
