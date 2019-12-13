@@ -1,50 +1,50 @@
 # Linux installations en ligne de commande (debian/ubuntu based)
 
 ## Description
-Sous linux **la plus part** des installations peuvent s'effectuer d'une seule tache en ligne de commande.
+Sous linux **la plus part** des installations peuvent s'effectuer d'une seule tâche en ligne de commande.
  
 ## Liste des logiciels
 ### Logiciels obligatoires
- * **Git**
- * **Compilateurs et debugger C++**
- * **CMake**
- * **Boost**
- * **Valgrind**
-### Logiciel recommandé
- * **Ninja** 
- 
+ * Git
+ * Compilateurs et debugger C++
+ * CMake
+ * Boost
+### Logiciels recommandés
+ * Ninja
+ * Valgrind
 
 ## Installations
 
 ### Git
-Dans un terminal exécutez la commande :<br/>
+Dans un terminal :<br/>
 ```
 sudo apt-get install git
 ```
 
 ### Compilateur et debugger C++
-Deux compilateurs possible pour medInria G++ et CLang.
-Il est recommander d'utiliser Clang.<br/>
-Pour G++, il est probable qu'il soit déjà installer par défault dans votre distibution de linux.<br/>
-Installer G++ dans un terminal exécutez la commande :<br/>
+Deux compilateurs possibles pour medInria G++ et CLang.
+
+Pour G++, il est probable qu'il soit déjà installé par défaut dans votre distribution de Linux.<br/>
+Pour installer G++ dans un terminal :<br/>
 ```
 sudo apt-get install g++
 ```
-<br/>
-Pour Clang et en particulier Clang-Tidy est indispansable pour la vérification des règles de codage.<br/>
-Installer Clang dans un terminal exécutez la commande :<br/>
+
+Concernant Clang, Clang-Tidy est intéressant pour la vérification des règles de codage.
+
+Installer Clang dans un terminal :<br/>
 ```
 sudo apt-get install clang clang-tidy
 ```
 <br/>
-Pour le debugger, il est probable qu'il soit déjà installer par défault dans votre distibution de linux.<br/>
-Installer GDB dans un terminal exécutez la commande :<br/>
+Pour le debugger, il est probable qu'il soit déjà installé par défaut dans votre distribution de Linux.<br/>
+Installer GDB dans un terminal :<br/>
 ```
 sudo apt-get install gdb
 ```
 
 ### CMake
-Installer CMake, dans un terminal exécutez la commande :<br/>
+Installer CMake, dans un terminal :<br/>
 ```
 sudo apt-get install cmake cmake-curses-gui cmake-qt-gui
 ```
@@ -52,33 +52,34 @@ sudo apt-get install cmake cmake-curses-gui cmake-qt-gui
 
 
 ### Boost
-Installer Boost, dans un terminal exécutez la commande :<br/>
+Installer Boost, dans un terminal :<br/>
 ```
 sudo apt-get install libboost-all-dev
 ```
 
 ### Valgrind
-Installer Valgrind, dans un terminal exécutez la commande :<br/>
+Installer Valgrind, dans un terminal :<br/>
 ```
 sudo apt-get install valgrind
 ```
 
 ### Ninja
 Ninja remplace make et permet des compilations plus rapides, il est de plus naturellement multi-threads et multi-processus.
-Installer Ninja, dans un terminal exécutez la commande :<br/>
+Installer Ninja, dans un terminal :<br/>
 ```
 sudo apt-get install ninja-build
 ```
 
 ## Astuces et conseils
 ### No LSB modules are available
-Supress “No LSB modules are available.” warning: 
+Supprimer l'avertissement “No LSB modules are available.” : 
 ```
 sudo apt-get install lsb-core 
 ```
 See https://askubuntu.com/questions/230766/how-lsb-module-affects-system-and-can-be-made-available-to-the-system
+
 ### OpenGL
-Sur certaine distributions légère comme par exemple XUbuntu il est necessaire d'installer exprecement les libs de devellopement OpenGL
+Sur certaines distributions légères, comme par exemple XUbuntu, il est nécessaire d'installer les bibliothèques de développement OpenGL :
 ```
 sudo apt-get install libglew-dev libsdl2-dev libsdl2-image-dev libglm-dev libfreetype6-dev
 ```
