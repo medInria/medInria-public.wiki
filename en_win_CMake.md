@@ -6,7 +6,7 @@ It supports directory hierarchies and applications that depend on multiple libra
 It has minimal dependencies, requiring only a C++ compiler on its own build system.
  
 ## Usage
-It's utils to:
+It's used to:
  * Download medInria dependencies (ITK, VTK, etc)
  * Configure the compilation
  * Generates medInria Visual Studio solutions and projects, plugins, and dependencies.
@@ -19,10 +19,10 @@ It's utils to:
 ### Process
 Follow the default CMake installation
 
-### Warning<br/>
-It is not recommended to add CMake to the system path, because it comes with some Qt dll that might conflict with the installer version of Qt.
+### Warning
+It is not recommended to add CMake to the system path, because it comes with some Qt `dll` that might conflict with the installer version of Qt.
 The malfunctions caused by this kind of problem are difficult to identify clearly, the debugging of this situation can be complex.
 
 ## Next installation
-The next instalation is Visual Studio.<br/>
+The next installation is Visual Studio.<br/>
 **[Visual Studio](en_win_visualstudio)**
