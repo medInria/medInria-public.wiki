@@ -17,7 +17,7 @@ Launch Qt installation.<br/>
 
 Click `Skip` unless you want to work with a Qt account. <br/>
 [[/img/devenv/windows/qt/Qt_1.PNG|alt="Access the account request Qt "]] <br/> <br/> <br/> <br/> <br/>
-Select the preferred instalation directory in `C: \ Qt`. <br/>
+Select the preferred installation directory in `C: \ Qt`. <br/>
 [[/img/devenv/windows/qt/Qt_2.PNG|alt="Choose the location "]] <br/> <br/> <br/> <br/>
 Select the version of Qt corresponding to the chosen Visual Studio, here MSVC 2017 64-bit. <br/>
 [[/img/devenv/windows/qt/Qt_3.PNG|alt="Choose the location "]] <br/> <br/> <br/> <br/>
@@ -25,7 +25,7 @@ The installation takes a while. <br/>
 [[/img/devenv/windows/qt/Qt_4.PNG|alt="Choose the location "]] <br/> <br/> <br/>
 
 ### Warning<br/>
-With Qt comes the QtCreator IDE, if you want to use it you will still have to install Visual Studio to have the compiler.
+With Qt comes the QtCreator IDE, if you want to use it you will still have to install Visual Studio to get the compiler.
 
 ## Next installation
 CMake is the next installation step.<br/>
