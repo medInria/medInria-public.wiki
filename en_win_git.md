@@ -4,7 +4,7 @@
 Git for Windows is, as the name implies, the Git client.
  
 ## Usage
-As part of medInria **`Git for Windows`** allows versionning of the source code and perform transactions with GitHub. <br/>
+As part of medInria `Git for Windows` allows versioning of the source code and perform exchanges with GitHub. <br/>
 
 ## Related pages
 * [Download](https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/Git-2.21.0-64-bit.exe)
@@ -28,7 +28,7 @@ Finalization of the installation. <br/>
 [[/img/devenv/windows/git/git_7.PNG|alt="fin "]] <br/>
 
 ### Warning<br/>
-**Bad options** may make the source download embed in **CMakes** and ultimately in **Visual Studio** inoperative.
+**Bad options** may make the source download embed in **CMake** and ultimately in **Visual Studio** inoperative.
 
 ## Next installation
 The next installation is `Tortoise Git`.<br/>
