@@ -10,27 +10,26 @@ Il sert de base à l'interface graphique de medInria  et assure en plus une abst
  * [Téléchargement](https://www.qt.io/download-thank-you)
  * [Page officielle](https://www.qt.io/)
 
-## Instalation
-Deux options s'offre à vous. L'instalation avec l'installeur officiel qui permet de bénéficier des dernière versions de Qt, c'est la **solution fortement recommander** ou l'instalation via les dépots de packages apt en ligne de commande.
+## Installation
+Deux options s'offre à vous. L’installation avec l'installeur officiel qui permet de bénéficier des dernières versions de Qt, ou l’installation via les dépôts de packages apt en ligne de commande.
+
+### Procédure ligne de commande
+Installer Qt :<br/>
+```
+sudo apt-get install cmake qt5-default
+```
+
 ### Procédure Graphique
-Apres avoir télécharger le fichier de l'installeur donnez lui les droits d'execution puis lancez l'installation de Qt soit directement pour une installation local à votre user ou avec sudo pour une installation système.<br/>
+Après avoir téléchargé le fichier de l'installeur, donnez lui les droits d’exécution puis lancez l'installation de Qt soit directement pour une installation locale à votre utilisateur ou avec `sudo` pour une installation système.<br/>
 
 Cliquez sur `Skip` à moins que vous ne vouliez travailler avec un compte Qt.<br/>
 [[/img/devenv/windows/qt/Qt_1.PNG|alt="Passer la demande de compte Qt"]]<br/><br/><br/><br/>
-Sélectionnez le répertoire d'instalation de préférence dans `C:\Qt`.<br/>
+Sélectionnez le répertoire d’installation de préférence dans `C:\Qt`.<br/>
 [[/img/devenv/windows/qt/Qt_2.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
 Sélectionnez la version de Qt correspondant au compilateur choisi.<br/>
 [[/img/devenv/windows/qt/Qt_3.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
 L'installation prend un certain temps.<br/>
 [[/img/devenv/windows/qt/Qt_4.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/>
 
-### Procédure ligne de commande
-Installer Qt, dans un terminal exécutez la commande :<br/>
-```
-sudo apt-get install cmake qt5-default
-```
 
-
-## Installation suivante
-Fin des installations
  
