@@ -141,4 +141,4 @@ Through Visual Studio 2017, or installing the application.
 
 # ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Add external projects
 
-/!\ TODO a common way to add external plugins into medInria
+/!\ Future: a common way to add/compile external plugins into medInria
