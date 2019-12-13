@@ -1,7 +1,7 @@
 # Visual studio
 
 ## Description
-Visual Studio is a multi-language IDE / Compiler package. Provided by Microsoft it is the one that integrates better with Windows.
+Visual Studio is a multi-language IDE / Compiler package. Provided by Microsoft, it is the one that integrates better with Windows.
 
  
 ## Usage
