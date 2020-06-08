@@ -1,6 +1,6 @@
 # ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Minimum supported OS
 
- * Ubuntu 16 / 18
+ * Ubuntu 16 / 18 / 20
  * Fedora 30
  * Mac 10.13
  * Windows 10
@@ -23,10 +23,14 @@ CMake should be >= CMake 3.3. You can check with `cmake --version`.
 
 ```bash
 sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev
-sudo apt install qtcreator
+```
+### On Ubuntu 20 with minimal installation
+
+```bash
+sudo apt install git cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev
 ```
 
-On Ubuntu 16: 
+### On Ubuntu 16
 ```bash
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && sudo apt-get update -y && sudo apt-get install gcc-7 g++-7 -y && sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && sudo update-alternatives --config gcc
 ```
