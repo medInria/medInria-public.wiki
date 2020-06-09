@@ -9,8 +9,8 @@
 
 Qt5 is needed to launch the application:
 
- * for ubuntu: qt5-default qttools5 qtdeclarative5 libqt5x11extras5 libqt5svg5
- * for fedora: qt5
+ * for Ubuntu: qt5-default qttools5 qtdeclarative5 libqt5x11extras5 libqt5svg5 libqt5quick5
+ * for Fedora: qt5
 
 
 # ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites for compilation
