@@ -69,16 +69,13 @@ git clone https://github.com/medInria/medInria-public.git
 cd medInria-public && mkdir build
 cd build
 ccmake .. 
-#CMAKE_BUILD_TYPE_externals_pro = RelWithDebInfo
-#CMAKE_BUILD_TYPE_medInria = RelWithDebInfo
-#medInria_BUILD_TYPE = RelWithDebInfo
 #If you want the external projects source and build in a directory in medInria-public, not at the root:
 #EP_CHECKBOX_ON_TOP_LEVEL = Off 
 make -j8 [package]
 ```
 
 In QtCreator:
- * Open the CMakeLists, and choose the compilation directory
+ * Open `medInria-public/src/CMakeLists`, and choose the compilation directory: `medInria-public/build/medInria-build`
  * Projects -> medInria -> Exec environment -> add env variables found in `build/superbuild/medInria.sh`: MEDINRIA_PLUGINS_DIR and MEDINRIA_PLUGINS_DIR_LEGACY
  * Cmake and compilation
 
