@@ -24,10 +24,10 @@ CMake should be >= CMake 3.3. You can check with `cmake --version`.
 ```bash
 sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev
 ```
-### On Ubuntu 20 with minimal installation
+### On Ubuntu 20 with *minimal installation*
 
 ```bash
-sudo apt install git cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev
+sudo apt install git cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev libclang-common-8-dev
 ```
 
 ### On Ubuntu 16
