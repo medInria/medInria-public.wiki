@@ -2,7 +2,7 @@
 
 You can find in these wiki information on how to set your development environment:
  * [Windows Français](fr_win_Development-environement-setup)
- * [Windows English ](en_win_Development-environement-setup)
+ * [Windows English ](https://github.com/medInria/medInria-public/wiki/en_win_Development-environment-setup)
  * [Linux Français  ](fr_linux_Development-environement-setup)
  * [Linux English   ](en_linux_Development-environement-setup)
  * [MacOS Français  ](fr_osx_Development-environement-setup)
