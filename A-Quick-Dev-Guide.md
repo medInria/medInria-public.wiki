@@ -53,7 +53,7 @@ Then:
 brew update
 brew install cmake
 brew install qt5
-brew install boost --with-python
+brew install boost
 ```
 
 ## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
