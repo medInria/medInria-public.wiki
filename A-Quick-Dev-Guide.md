@@ -1,11 +1,11 @@
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Minimum supported OS
+# Minimum supported OS
 
  * Ubuntu 16 / 18 / 20
  * Fedora 30
  * Mac 10.13
  * Windows 10
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites for running the binary
+# Pre-requisites for running the binary
 
 Qt5 is needed to launch the application:
 
@@ -13,9 +13,9 @@ Qt5 is needed to launch the application:
  * for Fedora: qt5
 
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites for compilation
+#Pre-requisites for compilation
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
+## On Linux
 
 CMake should be >= CMake 3.3. You can check with `cmake --version`.
 
@@ -41,7 +41,7 @@ sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && sudo apt-get update -y
 yum install gcc gcc-g++ gcc-c++ git cmake qt5 qt-devel libXt-devel boost-devel qtwebkit-devel
 ```
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Mac
+## On Mac
 
 In a terminal: 
  * `xcode-select --install`
@@ -56,13 +56,13 @@ brew install qt5
 brew install boost
 ```
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
+## On Windows
 
 [See en_win_Development-environement-setup](https://github.com/Florent2305/medInria-public/wiki/en_win_Development-environement-setup)
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Compilation
+# Compilation
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux & Mac
+## On Linux & Mac
 
 ``` bash
 git clone https://github.com/medInria/medInria-public.git
@@ -79,7 +79,7 @@ In QtCreator:
  * Projects -> medInria -> Exec environment -> add env variables found in `build/superbuild/medInria.sh`: MEDINRIA_PLUGINS_DIR and MEDINRIA_PLUGINS_DIR_LEGACY
  * Cmake and compilation
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
+## On Windows
 
 ```
 cmake .. -G "Visual Studio 16 2019" -A Win32 
@@ -88,9 +88,9 @@ msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configurati
 ```
 Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Packaging
+# Packaging
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
+## On Linux
 
 ```bash
 make package
@@ -100,7 +100,7 @@ And wait a bit... a new binary file is created for your OS.
 The generated file is a .zip, extract the file where you want.
 In a terminal, run cd bin and `./medInria_launcher.sh`, or directly double-click on `medInria_launcher.sh`
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Mac
+## On Mac
 
 ```bash
 make package
@@ -111,7 +111,7 @@ And wait a bit... a new binary file is created for your OS.
 The generated file is a .DMG, double-click on the binary and do the installation.
 You can find the software in your list of application.
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
+## On Windows
 
 You first need to compile everything in Release mode.
 Open medInria-public in Visual Studio, right-click on the project called PACKAGE, "Project only", "Generate ...".
@@ -125,9 +125,9 @@ The generated file is a .exe, double-click on the binary and do the installation
 You can find the software in your list of application.
 
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Run
+# Run
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux and Mac
+## On Linux and Mac
 
 ``` bash
 ./superbuild/medInria.sh [--debug]
@@ -136,10 +136,10 @@ You can find the software in your list of application.
  * Or, on Linux you can run the `medInria.sh` script in the package, in the `bin` directory. 
  * Or, on Mac, you can install the DMG package and run the application. 
 
-## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
+## On Windows
 
 Through Visual Studio 2017, or installing the application.
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Add external projects
+# Add external projects
 
 /!\ Future: a common way to add/compile external plugins into medInria
