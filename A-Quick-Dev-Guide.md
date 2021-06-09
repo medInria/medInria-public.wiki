@@ -13,7 +13,7 @@ Qt5 is needed to launch the application:
  * for Fedora: qt5
 
 
-#Pre-requisites for compilation
+# Pre-requisites for compilation
 
 ## On Linux
 
