@@ -24,7 +24,7 @@ CMake should be >= CMake 3.3. You can check with `cmake --version`.
 ```bash
 sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev
 ```
-### On Ubuntu 20 with *minimal installation*
+### On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*
 
 ```bash
 sudo apt install git cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev libclang-common-8-dev
@@ -59,6 +59,8 @@ brew install boost
 ## On Windows
 
 [See en_win_Development-environement-setup](https://github.com/Florent2305/medInria-public/wiki/en_win_Development-environement-setup)
+
+To compile the application on Windows with WSL2 through Ubuntu please look at the Linux part of this tutorial.
 
 # Compilation
 
