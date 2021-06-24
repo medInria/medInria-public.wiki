@@ -22,12 +22,12 @@ CMake should be >= CMake 3.3. You can check with `cmake --version`.
 ### On Deb based distributions (Debian, Ubuntu, Mint...)
 
 ```bash
-sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev
+sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev
 ```
 ### On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*
 
 ```bash
-sudo apt install git g++ cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev libclang-common-8-dev
+sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libxt-dev libclang-common-8-dev
 ```
 
 ### On Ubuntu 16
