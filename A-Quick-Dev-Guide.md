@@ -27,7 +27,7 @@ sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-d
 ### On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*
 
 ```bash
-sudo apt install git cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev libclang-common-8-dev
+sudo apt install git g++ cmake cmake-curses-gui qt5-default qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libboost-all-dev libxt-dev libclang-common-8-dev
 ```
 
 ### On Ubuntu 16
