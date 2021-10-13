@@ -15,7 +15,7 @@ It serves as a base for the medInria GUI and also provides an abstraction of the
 Launch Qt installation.<br/>
 
 
-Click `Skip` unless you want to work with a Qt account. <br/>
+Enter your Qt account. <br/>
 [[/img/devenv/windows/qt/Qt_1.PNG|alt="Access the account request Qt "]] <br/> <br/> <br/> <br/> <br/>
 Select the preferred installation directory in `C: \ Qt`. <br/>
 [[/img/devenv/windows/qt/Qt_2.PNG|alt="Choose the location "]] <br/> <br/> <br/> <br/>
