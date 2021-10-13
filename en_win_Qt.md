@@ -24,6 +24,8 @@ Select the version of Qt corresponding to the chosen Visual Studio, here MSVC 20
 The installation takes a while. <br/>
 [[/img/devenv/windows/qt/Qt_4.PNG|alt="Choose the location "]] <br/> <br/> <br/>
 
+Add "C:\Qt\5.12.11\msvc2017_64\bin" for instance to your PATH.
+
 ### Warning<br/>
 With Qt comes the QtCreator IDE, if you want to use it you will still have to install Visual Studio to get the compiler.
 
