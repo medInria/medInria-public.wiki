@@ -7,7 +7,7 @@ Boost is collection of software libraries and headers for C++.
 In medInria, boost is used for Legendre polynomials and spherical harmonics in `itkDataSHImage`.
 
 ## Related pages
- * [Download](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z)
+ * [Download](https://boostorg.jfrog.io/artifactory/main/release/1.76.0/source/boost_1_76_0.7z)
  * [Official website](https://www.boost.org/)
 
 ## Installation
