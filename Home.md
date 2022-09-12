@@ -1,7 +1,10 @@
 **Welcome to the medInria-public wiki!**<br/>
 
-## Quick dev guide: pre-requisites and compilation
-You can find all the information you need concerning pre-requisites, compilation and starting medInria in [**the Quick Dev Guide**](https://github.com/medInria/medInria-public/wiki/A-Quick-Dev-Guide).
+## Quick dev guide
+You can find all the information you need concerning pre-requisites, compilation and starting medInria in:
+
+ * [**the Quick Dev Guide - prerequisites**](https://github.com/medInria/medInria-public/wiki/A-Quick-Dev-Guide---prerequisites)
+ * [**the Quick Dev Guide - compilation**](https://github.com/medInria/medInria-public/wiki/A-Quick-Dev-Guide---compilation)
 
 ## or Step by step
 You can find in these wiki information on how to set your development environment:
