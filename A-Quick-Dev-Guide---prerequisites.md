@@ -1,44 +1,38 @@
 # Minimum supported OS
 
- * Ubuntu 16 / 18 / 20
- * Fedora 30
+ * Ubuntu 20
+ * Fedora 33
  * Mac 10.13
  * Windows 10
 
 # Pre-requisites for running the binary
 
-Qt5 is needed to launch the application:
-
- * for Ubuntu: qt5-default qttools5 qtdeclarative5 libqt5x11extras5 libqt5svg5 libqt5quick5
- * for Fedora: qt5
+ * for Ubuntu: `sudo apt-get install python-dev qt5-default libqt5quick5`
+ * for Fedora: `sudo yum install qt5-qtsvg-devel mesa-libGLU-devel`
 
 
 # Pre-requisites for compilation
 
 ## On Linux
 
-CMake should be >= CMake 3.3. You can check with `cmake --version`.
+CMake should be >= CMake 3.19. You can check with `cmake --version`.
 
-### On Deb based distributions (Debian, Ubuntu, Mint...)
+Qt version has to be 5.12 or 5.13. You can check with `qmake --version`.
+
+### On Ubuntu
 
 ```bash
 sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev
 ```
-### On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*
-
+On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*:
 ```bash
 sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libxt-dev libclang-common-8-dev
 ```
 
-### On Ubuntu 16
-```bash
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && sudo apt-get update -y && sudo apt-get install gcc-7 g++-7 -y && sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && sudo update-alternatives --config gcc
-```
-
-### On RPM based distributions (Fedora, Red-Hat, OpenSUSE...)
+### On Fedora
 
 ```bash
-yum install gcc gcc-g++ gcc-c++ git cmake qt5 qt-devel libXt-devel boost-devel qtwebkit-devel
+sudo yum install cmake qt5-qtbase-devel libXt-devel boost-devel qtwebkit-devel qt5-qttools qt5-qttools-devel qt5-qtdeclarative-devel qt5-qtx11extras-devel qt5-qtsvg-devel
 ```
 
 ## On Mac
