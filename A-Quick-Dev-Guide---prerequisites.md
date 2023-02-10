@@ -2,7 +2,7 @@
 
  * Ubuntu 20
  * Fedora 33
- * Mac 10.13
+ * Mac 10.15
  * Windows 10
 
 # Pre-requisites for running the binary
