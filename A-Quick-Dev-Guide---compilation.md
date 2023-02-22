@@ -20,7 +20,7 @@ In QtCreator:
 ## On Windows
 
 ```
-cmake .. -G "Visual Studio 16 2019" -A Win32 
+cmake .. -G "Visual Studio 16 2019" -A Win32 # or Win64 or x64 according to the version
 # Or "Visual Studio 14 2015", "Visual Studio 15 2017", without the "-A Win32" parameter
 msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configuration=Release
 ```
