@@ -1,33 +1,43 @@
 # Minimum supported OS
 
- * Ubuntu 20
- * Fedora 33
+ * Ubuntu 22
+ * Fedora 37
  * Mac 10.15
  * Windows 10
 
 # Pre-requisites for running the binary
 
- * for Ubuntu: `sudo apt-get install python-dev qt5-default libqt5quick5`
- * for Fedora: `sudo yum install qt5-qtsvg-devel mesa-libGLU-devel`
+ * for Ubuntu: `sudo apt install qtbase5-dev qt5-qmake qttools5-dev qttools5-dev-tools qtwebengine5-dev libqt5svg5-dev libqt5websockets5-dev libqt5x11extras5-dev`
+ * for Fedora: `sudo yum install qt5-qtsvg-devel mesa-libGLU-devel qt5-qtquickcontrols2-devel qt5-qtx11extras-devel libX`
 
 
 # Pre-requisites for compilation
 
 ## On Linux
 
-CMake should be >= CMake 3.19. You can check with `cmake --version`.
+CMake should be >= CMake 3.24. You can check with `cmake --version`.
 
-Qt version has to be 5.12 or 5.13. You can check with `qmake --version`.
+Qt version has to be 5.12 to 5.15. You can check with `qmake --version`.
 
 ### On Ubuntu
 
 ```bash
-sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev
+sudo apt install git g++ cmake cmake-curses-gui
+sudo apt install qtbase5-dev qt5-qmake qttools5-dev qttools5-dev-tools qtwebengine5-dev libqt5svg5-dev libqt5websockets5-dev libqt5x11extras5-dev
+sudo apt install libboost-all-dev libxt-dev
 ```
-On Ubuntu 20 with *minimal installation* or on Windows 10 *with WSL2*:
-```bash
-sudo apt install git g++ cmake cmake-curses-gui qt5-default libboost-all-dev qttools5-dev qtdeclarative5-dev libqt5svg5-dev libqt5x11extras5-dev libxt-dev libclang-common-8-dev
+if CMake version is too old
 ```
+sudo apt purge --auto-remove cmake
+sudo apt update && \
+sudo apt install -y software-properties-common lsb-release && \
+sudo apt clean all
+wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | gpg --dearmor - | sudo tee /etc/apt/trusted.gpg.d/kitware.gpg >/dev/null
+sudo apt-add-repository "deb https://apt.kitware.com/ubuntu/ $(lsb_release -cs) main"
+sudo apt update
+sudo apt install cmake
+```
+if apt version of Qt is not the right one, https://www.qt.io/offline-installers
 
 ### On Fedora
 
@@ -36,19 +46,20 @@ sudo yum install cmake qt5-qtbase-devel libXt-devel boost-devel qtwebkit-devel q
 ```
 
 ## On Mac
+You need to install XCode 12.4 from https://xcodereleases.com/.
 
-In a terminal: 
- * `xcode-select --install`
- * As on `https://brew.sh/`: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-
-Then:
-
-``` bash
+In a terminal:
+```
+xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" # from https://brew.sh
 brew update
 brew install cmake
 brew install qt5
 brew install boost
 ```
+Qt 5.12 or 5.13 is needed. Alternativaly to brew, you can find here a [Qt Offline Installer](https://www.qt.io/offline-installers) to install the 5.12.12 version.
+Then add Qt to your PATH or to Qt5_DIR during cmake step, for instance /Users/your_name/Qt5.12.12/5.12.12/clang_64/lib/cmake/Qt5.
+
 
 ## On Windows
 
