@@ -19,8 +19,8 @@ Or openMP: cmake .. -DOpenMP_ROOT="/usr/local/Cellar/libomp/17.0.6".
 ## On Windows
 
 ```
-cmake .. -G "Visual Studio 16 2019" -A Win32 # or Win64 or x64 according to the version
-# Or "Visual Studio 14 2015", "Visual Studio 15 2017", without the "-A Win32" parameter
+cmake .. -G "Visual Studio 15 2017" -A x64 # or for instance
+cmake .. -G "Visual Studio 17 2022" -A x64  
 msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configuration=Release
 ```
 Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
