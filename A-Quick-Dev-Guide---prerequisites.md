@@ -67,3 +67,6 @@ Then add Qt to your PATH or to Qt5_DIR during cmake step, for instance /Users/yo
 
 To compile the application on Windows with WSL2 through Ubuntu please look at the Linux part of this tutorial.
 
+# Prerequisites changes for dev branch
+ * Ubuntu: `sudo apt install libglvnd-dev`
+ * Windows: Visual Studio 16 2019 minimum
