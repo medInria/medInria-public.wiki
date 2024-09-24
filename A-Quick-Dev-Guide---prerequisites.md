@@ -57,7 +57,7 @@ brew install cmake
 brew install qt5
 brew install boost
 ```
-Qt 5.12 or 5.13 is needed. Alternativaly to brew, you can find here a [Qt Offline Installer](https://www.qt.io/offline-installers) to install the 5.12.12 version.
+Qt 5.12 or 5.13 is needed. Alternativaly to brew, you can find here a [Qt Online Installer (for macOS 10.15)](https://download.qt.io/archive/online_installers/4.5) or a [Qt Offline Installer](https://www.qt.io/offline-installers) to install the 5.12.12 version. You'll need to check the "Archive" parameter to display it.
 Then add Qt to your PATH or to Qt5_DIR during cmake step, for instance /Users/your_name/Qt5.12.12/5.12.12/clang_64/lib/cmake/Qt5.
 
 
