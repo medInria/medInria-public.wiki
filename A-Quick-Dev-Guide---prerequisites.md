@@ -69,3 +69,4 @@ To compile the application on Windows with WSL2 through Ubuntu please look at th
 # Prerequisites changes for dev branch
  * Ubuntu: `sudo apt install libglvnd-dev`
  * Windows: Visual Studio 16 2019 minimum
+ * Qt 5.15
