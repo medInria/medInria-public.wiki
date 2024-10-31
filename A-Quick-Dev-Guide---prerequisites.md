@@ -70,3 +70,9 @@ To compile the application on Windows with WSL2 through Ubuntu please look at th
  * Ubuntu: `sudo apt install libglvnd-dev`
  * Windows: Visual Studio 16 2019 minimum
  * Qt 5.15
+
+To install Qt5.15 with [Qt Online Installer](https://download.qt.io/archive/online_installers/4.5):
+ * Choose "Installation personnalisée" and an installation directory
+ * Choose Archive, remove the other filters, and filter
+ * Choose minimum: Qt5.15.2 (only module macOS or the one for your OS) for a very small installation (for CI)
+ * Add if needed Debug information, and/or Sources to dev.
