@@ -1,20 +1,26 @@
 # Compilation
 
-## On Linux & Mac
+If you want the external projects sources and builds inside medInria-public and not outside, add to cmake:
+`-DEP_CHECKBOX_CUSTOM_DIRS:BOOL=ON -DEP_CHECKBOX_ON_TOP_LEVEL:BOOL=OFF -DEP_CHECKBOX_SIDE_BY_SIDE:BOOL=OFF`
 
+## On Linux
 ``` bash
 git clone https://github.com/medInria/medInria-public.git
 cd medInria-public && mkdir build
 cd build
 cmake .. 
-#If you want the external projects sources and builds inside medInria-public and not outside, add to cmake:
-# -DEP_CHECKBOX_CUSTOM_DIRS:BOOL=ON -DEP_CHECKBOX_ON_TOP_LEVEL:BOOL=OFF -DEP_CHECKBOX_SIDE_BY_SIDE:BOOL=OFF
 make -j8 [package]
 ```
 
-### Paths on macOS
-You could need to set Qt path in CMake: /Users/your_name/Qt5.12.12/5.12.12/clang_64/lib/cmake/Qt5.
-Or openMP: cmake .. -DOpenMP_ROOT="/usr/local/Cellar/libomp/17.0.6".
+### On macOS
+``` bash
+git clone https://github.com/medInria/medInria-public.git
+cd medInria-public && mkdir build
+cd build
+cmake .. -DQt5_DIR="/Users/your_name/Qt5.15/5.15.2/clang_64/lib/cmake/Qt5" -DOpenMP_ROOT="/usr/local/Cellar/libomp/17.0.6"
+make -j8 [package]
+```
+(change path name and version of libomp)
 
 ## On Windows
 
