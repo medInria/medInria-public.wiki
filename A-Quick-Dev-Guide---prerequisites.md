@@ -77,3 +77,4 @@ To install Qt5.15 with [Qt Online Installer](https://download.qt.io/archive/onli
  * Choose Archive, remove the other filters, and filter
  * Choose minimum: Qt5.15.2 (only module macOS or the one for your OS) for a very small installation (for CI)
  * Add if needed Debug information, and/or Sources to dev.
+ * Add OpenSSL 64-bit binaries (MSVC 2019)
